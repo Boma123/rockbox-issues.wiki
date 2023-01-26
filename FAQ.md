@@ -1,5 +1,3 @@
-# FAQs
-
 ### Is Rockbox available as a native Android / iOS app?
 Not yet. The preview version of the app is provided as a PWA (progressive web app) only which is easier to update and to maintain during the early phase of the preview. You can install the PWA (see below) and it will then look and feel like a native app. While provided as a PWA the app startup time is a bit on the slow side. Bear with us ,) Blazing fast native apps are in development and will be available soon.
 
