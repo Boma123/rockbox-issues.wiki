@@ -1,3 +1,3 @@
-Welcome to the rockbox-issues wiki!
+Welcome to the Rockbox Preview / Beta Wiki!
 
-Under construction
+FAQs
