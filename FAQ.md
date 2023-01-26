@@ -2,7 +2,7 @@
 Not yet. The preview version of the app is provided as a PWA (progressive web app) which is easier to update and to maintain during the early phase of the preview. You can install the PWA (see below) and it will look and feel like a native app. While provided as a PWA the app startup time is a bit on the slow side. Bear with us ,) Blazing fast native apps are in development and will be available soon.
 
 ### How can I install the app?
-A progressive web app can be installed and can then used like any other app on your phone (i.e. without having to open the browser). Exact procedure depends on your browser :
+A progressive web app can be installed then used like any other app on your phone (i.e. without having to open the browser). Procedure depends on your browser :
 * Chrome on Android: simply confirm the Install popup. If you missed it, press the "three dot" icon in the upper right to open the menu. Select "Add to Home screen." Press the "Add" button in the popup. When asked, please allow the app to show you notifications
 * Safari on iOS: To install the app, press the "Share" button and select "Add to Home Screen" from the popup.
 
